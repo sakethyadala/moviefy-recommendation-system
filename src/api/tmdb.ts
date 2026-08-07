@@ -17,7 +17,7 @@ export interface Movie {
   genre_ids?: number[];
   genres?: Genre[];
   runtime?: number;
-}
+
 
 export interface Genre {
   id: number;
